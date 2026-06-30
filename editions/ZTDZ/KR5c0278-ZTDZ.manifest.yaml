@@ -1,0 +1,75 @@
+canonical_identifier: bkk:krp/KR5c0278/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0278/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太清金液神丹經
+  date: '2015-08-29 00:55:23.016417'
+  source:
+    repository: kanripo
+    path: KR5c0278
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0278_000-ZTDZ.yaml, hash: 'sha256:f7f648b69f43d2a6c9887c419959690e7d8e36fe74f917d3c4b40b56badd5e25'}
+  - {seq: 1, filename: KR5c0278_001-ZTDZ.yaml, hash: 'sha256:28fab3c37dc58cb84654d1bfd6149ebf582516c581859ee88a64fe40fb966489'}
+  - {seq: 2, filename: KR5c0278_002-ZTDZ.yaml, hash: 'sha256:02d3cb2203943da8d64ded56ac6eb09a089cbf85ccc8b6f80f3bc5182601211d'}
+  - {seq: 3, filename: KR5c0278_003-ZTDZ.yaml, hash: 'sha256:22b4766587cbae6f994b9996f54bfdd731f40514b488647b5e4d5e97454e257d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0278_000-ZTDZ.markers.yaml, hash: 'sha256:899214b5766c43823336566af5a07350c90bcda82b4bbb3f8fcd15175ef8c578'}
+  - {seq: 1, role: markers, filename: assets/KR5c0278_001-ZTDZ.markers.yaml, hash: 'sha256:4a809a2ee512279f1478c8c75d97f5e7409e3226f09c5f203a3df044f2635bca'}
+  - {seq: 2, role: markers, filename: assets/KR5c0278_002-ZTDZ.markers.yaml, hash: 'sha256:ef057e8e7b0f4fcbed08bd81c1c5c715fee1de0611e725409ca6318aa6d4291c'}
+  - {seq: 3, role: markers, filename: assets/KR5c0278_003-ZTDZ.markers.yaml, hash: 'sha256:16bd1775e93c1ae68bc7d04bb4842c607c0f446e94a3691d550b79f0518958f3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5c0278_SJB_001-180746c
+    span:
+    - body
+    - 0
+    - 6555
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0278_SJB_002-180753b
+    span:
+    - body
+    - 0
+    - 3514
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5c0278_SJB_003-180757a
+    span:
+    - body
+    - 0
+    - 5639
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:14a0134a217244238a1805bc80f21d3e818859c503afbbc4add22aaa8fbfb3a8

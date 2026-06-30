@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR5c0278/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0278/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太清金液神丹經
+  date: '2015-08-29 00:55:23.016417'
+  source:
+    repository: kanripo
+    path: KR5c0278
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0278_000-HFL.yaml, hash: 'sha256:7f13a6ed664806bcdca4688895585d15021b06179c9d1c3fa805ed88ae68e20c'}
+  - {seq: 1, filename: KR5c0278_001-HFL.yaml, hash: 'sha256:673430bf44c1dbaa8e92ec37bcebdc7323a95ce9dc81c706a5c6bbfb2208b157'}
+  - {seq: 2, filename: KR5c0278_002-HFL.yaml, hash: 'sha256:2dd19a6eac2549b92009f12720e62c767e17c5fd04bd8a9bd04b50081bcd5744'}
+  - {seq: 3, filename: KR5c0278_003-HFL.yaml, hash: 'sha256:e89f9d089359228446b7ffde860e101d2dca169c7acb034f9edbd7222d66676f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5c0278_001-HFL.markers.yaml, hash: 'sha256:f3c9c09ade60b79d9d62f0345bac45aa1d74b9c3ed3be604796b1eabf8223ea4'}
+  - {seq: 2, role: markers, filename: assets/KR5c0278_002-HFL.markers.yaml, hash: 'sha256:801a241cbde5441f5441a4374406a5ed0c5e935086f3664e05a64e3ef3185bdb'}
+  - {seq: 3, role: markers, filename: assets/KR5c0278_003-HFL.markers.yaml, hash: 'sha256:fb81da6cba7212bc0c72ad56c630493df526bbfb96c3aa195a84442d735ffdd0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5c0278_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 6555
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5c0278_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 3514
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5c0278_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 5639
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:ce75e0f9a0fe842e4f32fcebc1e6df94c5d5a41b5dd3d433a73c553546053555

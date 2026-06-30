@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR5c0278/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太清金液神丹經
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 00:55:23.016417'
+  source:
+    repository: kanripo
+    path: KR5c0278/KR5c0278_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:b76c32977dffefd46b672162d2add8c504cae5a53cb0ccb2c4eeaa13fc5d056c
